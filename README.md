@@ -123,3 +123,9 @@ git push -u origin main
 1. `version` 是否递增了（未递增会被客户端判定为「无更新」而跳过）
 2. 仓库名与分支是否确为 `readtrace-content@main`
 3. jsDelivr 有缓存延迟，必要时等几分钟或直接访问 `raw.githubusercontent.com` 路径确认已生效
+
+---
+
+## 八、版权与免责声明
+
+本仓库收录的第三方作品封面、标题、简介及关联素材仅用于阅痕 ReadTrace 客户端的个人非商业文化记录与展示，版权及商标权均归原著作权人或原平台所有。如涉及侵权，请通过 Issue 告知，核实后将第一时间移除或替换。
